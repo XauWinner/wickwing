@@ -1,0 +1,4 @@
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0b1026;overflow:hidden;font-family:Georgia,serif}
+#sky{display:block;width:100vw;height:calc(100vh - 34px)}
+#bar{height:34px;display:flex;gap:22px;align-items:center;padding:0 16px;color:#ffe9b8;background:#141a38;font:14px system-ui}
+#bar b{letter-spacing:3px;color:#ffb84d}
